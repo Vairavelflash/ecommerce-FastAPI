@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+python-dotenv
+pydantic
+passlib[bcrypt]
+python-jose[crypography]
